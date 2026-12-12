@@ -1,0 +1,58 @@
+const products = [
+  {
+    id: 1,
+    name: "Premium Running Shoes",
+    category: "Shoes",
+    price: 89,
+    rating: 4.8,
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700",
+    description: "Comfortable and stylish running shoes designed for everyday performance.",
+  },
+  {
+    id: 2,
+    name: "Classic Black Watch",
+    category: "Accessories",
+    price: 120,
+    rating: 4.7,
+    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700",
+    description: "A timeless watch with a minimalist design and premium finish.",
+  },
+  {
+    id: 3,
+    name: "Modern Headphones",
+    category: "Electronics",
+    price: 75,
+    rating: 4.9,
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700",
+    description: "Enjoy immersive sound and comfortable listening throughout the day.",
+  },
+  {
+    id: 4,
+    name: "Stylish Backpack",
+    category: "Accessories",
+    price: 55,
+    rating: 4.6,
+    image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=700",
+    description: "A practical backpack with plenty of room for your daily essentials.",
+  },
+  {
+    id: 5,
+    name: "Smart Camera",
+    category: "Electronics",
+    price: 250,
+    rating: 4.9,
+    image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=700",
+    description: "Capture memorable moments with this versatile digital camera.",
+  },
+  {
+    id: 6,
+    name: "White Casual Sneakers",
+    category: "Shoes",
+    price: 65,
+    rating: 4.5,
+    image: "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?w=700",
+    description: "Everyday sneakers that combine simplicity, comfort and style.",
+  },
+];
+
+export default products;
